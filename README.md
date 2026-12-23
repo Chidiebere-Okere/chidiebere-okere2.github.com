@@ -1,21 +1,22 @@
 
-# Data Professional Survey Breakdown Analysis | Power BI
+# BG Sales Analysis | Power BI
 
 ## Project Overview
-This project analyzes data professional survey responses to identify salary trends, 
-explore programming language preferences, examine career demographics, 
-and evaluate job satisfaction using Microsoft Power BI.
+This project provides an overview of sales performance across different fashion stores, chains, territories, and selling areas. 
+It helps identify top-performing stores, compare annual sales, and monitor business performanceusing Microsoft Power BI.
 
 ## Tools Used
 - Microsoft Power BI
 
 ## Key Analysis
-- Analyzed the geographical distribution of data professionals across different countries.
-- Compared average salaries across different data-related job titles.
-- Identified the most popular programming languages among survey respondents.
-- Examined average salary differences between male and female professionals.
-- Evaluated employee satisfaction with salary and work-life balance.
-- Analyzed survey demographics, including total participants and average age.
+- Overall Sales Performance Analysis.
+- Store Performance Analysis.
+- Geographical Sales Analysis.
+- Annual Sales Analysis.
+- Fashion Chain Performance Analysis.
+- Sales Productivity Analysis.
+- Territory-Based Analysis.
+- Detailed Data Analysis.
 
 ## Project Files
 - Power BI dashboard (.pbix)
@@ -23,10 +24,9 @@ and evaluate job satisfaction using Microsoft Power BI.
 - PDF report
 
 ## Key Insights
-The analysis highlights Python as the dominant programming language 
-and Data Scientists as the highest-paid job category. 
-It also reveals that salary satisfaction is lower than work-life balance satisfaction, 
-suggesting compensation is an important area for further investigation.
+The analysis demonstrates that sales performance varies across stores, fashion chains, and geographical locations. 
+A small group of stores accounts for relatively high annual sales, 
+while differences in selling area and sales productivity provide opportunities for further investigation. 
 
 ## Author
 Chidiebere Okere
@@ -38,4 +38,4 @@ Data Analyst | SQL | Power BI | Tableau | Excel | Data Visualization | Business 
 
 
 
-Data Analyst | SQL | Power BI | Tableau | Excel | Data Visualization | Business Intelligence |Systems Analyst
+
