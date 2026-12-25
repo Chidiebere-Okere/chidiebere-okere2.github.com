@@ -3,7 +3,7 @@
 
 ## Project Overview
 This project provides an overview of sales performance across different fashion stores, chains, territories, and selling areas. 
-It helps identify top-performing stores, compare annual sales, and monitor business performanceusing Microsoft Power BI.
+It helps identify top-performing stores, compare annual sales, and monitor business performance using Microsoft Power BI.
 
 ## Tools Used
 - Microsoft Power BI
